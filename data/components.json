@@ -1,0 +1,221 @@
+[
+  {
+    "id": "comp-01",
+    "name": "Button",
+    "healthScore": 78,
+    "instanceCount": 142,
+    "totalDeviations": 8,
+    "commonDeviation": "Color mismatch · accent variants",
+    "trend": "declining",
+    "pages": ["Dashboard", "Transactions", "Onboarding", "Payments", "Settings"]
+  },
+  {
+    "id": "comp-02",
+    "name": "Card",
+    "healthScore": 72,
+    "instanceCount": 98,
+    "totalDeviations": 12,
+    "commonDeviation": "Padding reduced from 16px to 12px",
+    "trend": "declining",
+    "pages": ["Dashboard", "Transactions", "Analytics", "Help Center"]
+  },
+  {
+    "id": "comp-03",
+    "name": "Input",
+    "healthScore": 81,
+    "instanceCount": 67,
+    "totalDeviations": 5,
+    "commonDeviation": "Compressed inner padding",
+    "trend": "stable",
+    "pages": ["Transactions", "Settings", "Onboarding", "Payments"]
+  },
+  {
+    "id": "comp-04",
+    "name": "Select",
+    "healthScore": 88,
+    "instanceCount": 34,
+    "totalDeviations": 3,
+    "commonDeviation": "Border-radius mismatch",
+    "trend": "improving",
+    "pages": ["Transactions", "Analytics", "Settings"]
+  },
+  {
+    "id": "comp-05",
+    "name": "Modal",
+    "healthScore": 65,
+    "instanceCount": 18,
+    "totalDeviations": 6,
+    "commonDeviation": "Unbounded max-width on mobile",
+    "trend": "declining",
+    "pages": ["Payments", "Settings", "Profile"]
+  },
+  {
+    "id": "comp-06",
+    "name": "Table",
+    "healthScore": 70,
+    "instanceCount": 24,
+    "totalDeviations": 9,
+    "commonDeviation": "Row gap compression",
+    "trend": "declining",
+    "pages": ["Transactions", "Payments", "Analytics"]
+  },
+  {
+    "id": "comp-07",
+    "name": "Badge",
+    "healthScore": 91,
+    "instanceCount": 86,
+    "totalDeviations": 3,
+    "commonDeviation": "Background color shade drift",
+    "trend": "stable",
+    "pages": ["Transactions", "Payments", "Dashboard", "Analytics"]
+  },
+  {
+    "id": "comp-08",
+    "name": "NavBar",
+    "healthScore": 85,
+    "instanceCount": 10,
+    "totalDeviations": 4,
+    "commonDeviation": "Horizontal padding reduced",
+    "trend": "improving",
+    "pages": [
+      "Dashboard",
+      "Transactions",
+      "Settings",
+      "Analytics",
+      "Payments",
+      "Profile",
+      "Help Center",
+      "Onboarding"
+    ]
+  },
+  {
+    "id": "comp-09",
+    "name": "Sidebar",
+    "healthScore": 82,
+    "instanceCount": 8,
+    "totalDeviations": 3,
+    "commonDeviation": "Width narrower than spec",
+    "trend": "stable",
+    "pages": ["Settings", "Analytics", "Dashboard"]
+  },
+  {
+    "id": "comp-10",
+    "name": "Tabs",
+    "healthScore": 89,
+    "instanceCount": 15,
+    "totalDeviations": 2,
+    "commonDeviation": "Active tab font-weight mismatch",
+    "trend": "improving",
+    "pages": ["Analytics", "Settings", "Profile"]
+  },
+  {
+    "id": "comp-11",
+    "name": "Avatar",
+    "healthScore": 86,
+    "instanceCount": 42,
+    "totalDeviations": 2,
+    "commonDeviation": "Rounded square instead of circle",
+    "trend": "stable",
+    "pages": ["Profile", "Dashboard", "Settings"]
+  },
+  {
+    "id": "comp-12",
+    "name": "Tooltip",
+    "healthScore": 90,
+    "instanceCount": 28,
+    "totalDeviations": 2,
+    "commonDeviation": "Max-width exceeds spec",
+    "trend": "stable",
+    "pages": ["Analytics", "Dashboard", "Transactions"]
+  },
+  {
+    "id": "comp-13",
+    "name": "Dropdown",
+    "healthScore": 79,
+    "instanceCount": 22,
+    "totalDeviations": 4,
+    "commonDeviation": "Vertical padding compressed",
+    "trend": "declining",
+    "pages": ["Payments", "Transactions", "Settings"]
+  },
+  {
+    "id": "comp-14",
+    "name": "Breadcrumb",
+    "healthScore": 95,
+    "instanceCount": 12,
+    "totalDeviations": 1,
+    "commonDeviation": "Separator color slightly off",
+    "trend": "stable",
+    "pages": ["Settings", "Help Center", "Analytics"]
+  },
+  {
+    "id": "comp-15",
+    "name": "Pagination",
+    "healthScore": 83,
+    "instanceCount": 8,
+    "totalDeviations": 3,
+    "commonDeviation": "Button gap too tight",
+    "trend": "improving",
+    "pages": ["Transactions", "Help Center"]
+  },
+  {
+    "id": "comp-16",
+    "name": "Alert",
+    "healthScore": 92,
+    "instanceCount": 14,
+    "totalDeviations": 1,
+    "commonDeviation": "Icon size 16px instead of 20px",
+    "trend": "stable",
+    "pages": ["Payments", "Settings", "Onboarding"]
+  },
+  {
+    "id": "comp-17",
+    "name": "Toggle",
+    "healthScore": 87,
+    "instanceCount": 19,
+    "totalDeviations": 2,
+    "commonDeviation": "Missing transition animation",
+    "trend": "improving",
+    "pages": ["Settings", "Profile"]
+  },
+  {
+    "id": "comp-18",
+    "name": "Checkbox",
+    "healthScore": 84,
+    "instanceCount": 31,
+    "totalDeviations": 3,
+    "commonDeviation": "Checked color uses wrong indigo",
+    "trend": "stable",
+    "pages": ["Onboarding", "Settings", "Payments"]
+  },
+  {
+    "id": "comp-19",
+    "name": "Radio",
+    "healthScore": 93,
+    "instanceCount": 16,
+    "totalDeviations": 1,
+    "commonDeviation": "Ring width 1px instead of 2px",
+    "trend": "stable",
+    "pages": ["Onboarding", "Settings"]
+  },
+  {
+    "id": "comp-20",
+    "name": "DatePicker",
+    "healthScore": 76,
+    "instanceCount": 9,
+    "totalDeviations": 5,
+    "commonDeviation": "Calendar grid gap inconsistent",
+    "trend": "declining",
+    "pages": ["Transactions", "Analytics", "Payments"]
+  },
+  {
+    "id": "comp-21",
+    "name": "StatCard",
+    "healthScore": 80,
+    "instanceCount": 24,
+    "totalDeviations": 4,
+    "commonDeviation": "Value text color drift",
+    "trend": "stable",
+    "pages": ["Dashboard", "Analytics"]
+  }
+]

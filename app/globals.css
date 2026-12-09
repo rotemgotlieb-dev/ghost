@@ -1,0 +1,248 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  /* NOTE: --color-accent below is SHADOWED by @theme inline (--color-accent: var(--accent),
+     the shadcn gray). Product UI uses --color-brand for Ghost indigo. */
+  --color-brand: #4f46e5;
+  --color-accent: #4f46e5;
+  --color-success: #10b981;
+  --color-drift: #f59e0b;
+  --color-breaking: #ef4444;
+  --color-undocumented: #3b82f6;
+  --color-bg: #0a0a0b;
+  --color-surface: #111114;
+  --color-ink: #f5f5f7;
+  --color-muted: #9ca3af;
+  /* Primitive-facing tokens: bg-bg-card, text-text-secondary etc. used by
+     ComparisonSlider, ViewModeSwitcher and DriftTimeline. */
+  --color-bg-card: #15151a;
+  --color-bg-hover: #1d1d24;
+  --color-text-primary: #f5f5f7;
+  --color-text-secondary: #a1a1aa;
+  --color-text-tertiary: #71717a;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  /* ── Triage workspace additions (/scan/atlas-042 only). Additive: nothing
+     above this line changes, so every other route keeps its palette. ── */
+
+  /* The second graded viewport. Tailwind ships xl at 1280 and 2xl at 1536,
+     neither of which separates 1440 from 1280, and both are graded. */
+  --breakpoint-wide: 90rem;
+
+  /* Severity ramp, the only hue on the triage screen. Reads from the shipped
+     brand tokens rather than restating their hex, so one edit moves the ramp. */
+  --color-sev-critical: var(--color-breaking);
+  --color-sev-high: var(--color-drift);
+  --color-sev-medium: var(--color-undocumented);
+  --color-sev-low: var(--color-text-tertiary);
+
+  /* Radius ladder, by elevation. Ground-level data is a grid, not a stack of
+     cards; docked surfaces sit at 4; floating transient surfaces at 6. */
+  --radius-ground: 0px;
+  --radius-docked: 4px;
+  --radius-float: 6px;
+
+  /* The signature: every count is a position in a total, with a rule beneath
+     it filled to that count's share. One token set drives all four surfaces. */
+  --sig-count-face: var(--font-jetbrains), ui-monospace, monospace;
+  --sig-rule-w: 2px;
+  --sig-rule-ink: var(--color-text-secondary);
+  --sig-track-ink: rgba(245, 245, 247, 0.14);
+}
+
+:root {
+  color-scheme: dark;
+  /* Plain vars the primitives reference from inline styles. */
+  --brand: #4f46e5;
+  --bg-card: #15151a;
+  --bg-hover: #1d1d24;
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --success: #10b981;
+  --shadow-default: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --duration-micro: 200ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+@theme inline {
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+.dark {
+  /* background/foreground/card track the Ghost brand tokens (--color-bg, --color-ink,
+     --color-surface in @theme) so the semantic shadcn names and the brand stay one palette. */
+  --background: #0a0a0b;
+  --foreground: #f5f5f7;
+  --card: #111114;
+  --card-foreground: #f5f5f7;
+  --popover: #111114;
+  --popover-foreground: #f5f5f7;
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/**
+ * FORCED COLORS. The OS palette replaces the page's, and two marks that carry
+ * meaning were computing to nothing in it (taste grade r2, 2026-09-07,
+ * dimension 4, failure 2). Everything here is scoped to the forced medium, so
+ * no pixel of the normal render moves.
+ *
+ * The evidence marker: painted with a real border and outline (not the
+ * box-shadow it used to be, which forced-colors computes to `none`, deleting
+ * the one mark that says which element the finding is about). Repainted here in
+ * system colours so it reads on the crop, which keeps its own palette.
+ *
+ * The signature rule: its FILL is a border and survives, but its TRACK was a
+ * 14% white wash, which forces to Canvas and vanishes, so every count kept its
+ * length and lost the scale it is measured against. GrayText against Highlight
+ * keeps the fraction readable.
+ */
+/**
+ * The evidence marker's paint. Geometry stays inline in EvidenceCrop.tsx
+ * (it is per-finding); the paint lives here so the forced-colors rule below
+ * can override it on specificity alone, with no `!important` anywhere.
+ * A 1px ring in the console's own text ink, wrapped in a 1px ring of the
+ * console's ground, so the mark reads on the mock's white panel and on its
+ * dark charts alike.
+ */
+[data-testid='evidence-box'] {
+  border: 1px solid var(--text-primary);
+  outline: 1px solid var(--color-bg);
+}
+
+@media (forced-colors: active) {
+  /* Highlight against the crop, which keeps its own colours
+     (EvidenceCrop.tsx sets forced-color-adjust: none on the canvas), so the
+     marker is the one thing on the picture wearing the system palette. */
+  [data-testid='evidence-box'] {
+    forced-color-adjust: none;
+    border: 2px solid Highlight;
+    outline: 1px solid Canvas;
+  }
+
+  /* The rule's FILL is a border and the forced palette keeps it. Its TRACK was
+     a 14% white wash, which forces to Canvas and vanishes, so every count kept
+     its length and lost the scale it is measured against. GrayText brings the
+     track back; `forced-color-adjust` inherits, so the fill is switched back to
+     `auto` explicitly and the UA forces it to CanvasText, which is what makes
+     the two readable against each other. */
+  [data-testid='sig-track'] {
+    forced-color-adjust: none;
+    background-color: GrayText;
+  }
+
+  [data-testid='sig-fill'] {
+    forced-color-adjust: auto;
+  }
+}

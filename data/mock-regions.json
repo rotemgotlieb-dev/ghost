@@ -1,0 +1,1532 @@
+{
+  "mock": {
+    "width": 1024,
+    "height": 640
+  },
+  "signature": "ac7e1a4293bc2437",
+  "nodes": {
+    "0": {
+      "path": "0",
+      "tag": "div",
+      "role": "nav-bar",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "width": 960,
+        "height": 52
+      },
+      "ink": {
+        "x": 32,
+        "y": 32,
+        "width": 960,
+        "height": 52
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1": {
+      "path": "1",
+      "tag": "div",
+      "role": "stat-card-row",
+      "rect": {
+        "x": 32,
+        "y": 108,
+        "width": 960,
+        "height": 89
+      },
+      "ink": {
+        "x": 32,
+        "y": 108,
+        "width": 960,
+        "height": 89
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2": {
+      "path": "2",
+      "tag": "div",
+      "role": "transaction-card",
+      "rect": {
+        "x": 32,
+        "y": 221,
+        "width": 960,
+        "height": 325.5
+      },
+      "ink": {
+        "x": 32,
+        "y": 221,
+        "width": 960,
+        "height": 325.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "6px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "3": {
+      "path": "3",
+      "tag": "div",
+      "role": "button-row",
+      "rect": {
+        "x": 32,
+        "y": 570.5,
+        "width": 960,
+        "height": 37.5
+      },
+      "ink": {
+        "x": 32,
+        "y": 570.5,
+        "width": 247.18,
+        "height": 37.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "": {
+      "path": "",
+      "tag": "div",
+      "role": "page-background",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 640
+      },
+      "ink": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 640
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(246, 247, 249)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/0": {
+      "path": "0/0",
+      "tag": "div",
+      "role": "logo-mark",
+      "rect": {
+        "x": 44,
+        "y": 46,
+        "width": 24,
+        "height": 24
+      },
+      "ink": {
+        "x": 44,
+        "y": 46,
+        "width": 24,
+        "height": 24
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(79, 70, 229)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "6px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/1": {
+      "path": "0/1",
+      "tag": "div",
+      "role": "wordmark",
+      "rect": {
+        "x": 84,
+        "y": 53,
+        "width": 80,
+        "height": 10
+      },
+      "ink": {
+        "x": 84,
+        "y": 53,
+        "width": 80,
+        "height": 10
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(17, 24, 39)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/2": {
+      "path": "0/2",
+      "tag": "div",
+      "role": null,
+      "rect": {
+        "x": 180,
+        "y": 58,
+        "width": 508,
+        "height": 0
+      },
+      "ink": null,
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/3": {
+      "path": "0/3",
+      "tag": "div",
+      "role": "nav-link",
+      "rect": {
+        "x": 704,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "ink": {
+        "x": 704,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(107, 114, 128)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/4": {
+      "path": "0/4",
+      "tag": "div",
+      "role": "nav-link",
+      "rect": {
+        "x": 784,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "ink": {
+        "x": 784,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(107, 114, 128)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/5": {
+      "path": "0/5",
+      "tag": "div",
+      "role": "nav-link",
+      "rect": {
+        "x": 864,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "ink": {
+        "x": 864,
+        "y": 54,
+        "width": 64,
+        "height": 8
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(107, 114, 128)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "0/6": {
+      "path": "0/6",
+      "tag": "div",
+      "role": "avatar",
+      "rect": {
+        "x": 952,
+        "y": 44,
+        "width": 28,
+        "height": 28
+      },
+      "ink": {
+        "x": 952,
+        "y": 44,
+        "width": 28,
+        "height": 28
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(229, 231, 235)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "50%",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/0": {
+      "path": "1/0",
+      "tag": "div",
+      "role": "stat-card",
+      "rect": {
+        "x": 32,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "ink": {
+        "x": 32,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(238, 238, 255)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "8px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/0/0": {
+      "path": "1/0/0",
+      "tag": "div",
+      "role": "stat-label",
+      "rect": {
+        "x": 44,
+        "y": 120,
+        "width": 288,
+        "height": 18
+      },
+      "ink": {
+        "x": 44,
+        "y": 121,
+        "width": 76.19,
+        "height": 15
+      },
+      "glyph": {
+        "x": 44,
+        "y": 121,
+        "width": 76.19,
+        "height": 15
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(107, 114, 128)",
+      "borderRadius": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "text": "Total Balance"
+    },
+    "1/0/1": {
+      "path": "1/0/1",
+      "tag": "div",
+      "role": "stat-value",
+      "rect": {
+        "x": 44,
+        "y": 144,
+        "width": 288,
+        "height": 27
+      },
+      "ink": {
+        "x": 44,
+        "y": 146,
+        "width": 75.61,
+        "height": 23
+      },
+      "glyph": {
+        "x": 44,
+        "y": 146,
+        "width": 75.61,
+        "height": 23
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(28, 28, 48)",
+      "borderRadius": "0px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "text": "$24,500"
+    },
+    "1/0/2": {
+      "path": "1/0/2",
+      "tag": "div",
+      "role": "stat-bar",
+      "rect": {
+        "x": 44,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "ink": {
+        "x": 44,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(79, 70, 229)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "2px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/1": {
+      "path": "1/1",
+      "tag": "div",
+      "role": "stat-card",
+      "rect": {
+        "x": 356,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "ink": {
+        "x": 356,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "8px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/1/0": {
+      "path": "1/1/0",
+      "tag": "div",
+      "role": "stat-label",
+      "rect": {
+        "x": 368,
+        "y": 120,
+        "width": 288,
+        "height": 18
+      },
+      "ink": {
+        "x": 368,
+        "y": 121,
+        "width": 41.88,
+        "height": 15
+      },
+      "glyph": {
+        "x": 368,
+        "y": 121,
+        "width": 41.88,
+        "height": 15
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(107, 114, 128)",
+      "borderRadius": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "text": "Income"
+    },
+    "1/1/1": {
+      "path": "1/1/1",
+      "tag": "div",
+      "role": "stat-value",
+      "rect": {
+        "x": 368,
+        "y": 144,
+        "width": 288,
+        "height": 27
+      },
+      "ink": {
+        "x": 368,
+        "y": 146,
+        "width": 75.61,
+        "height": 23
+      },
+      "glyph": {
+        "x": 368,
+        "y": 146,
+        "width": 75.61,
+        "height": 23
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(28, 28, 48)",
+      "borderRadius": "0px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "text": "$12,800"
+    },
+    "1/1/2": {
+      "path": "1/1/2",
+      "tag": "div",
+      "role": "stat-bar",
+      "rect": {
+        "x": 368,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "ink": {
+        "x": 368,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(16, 185, 129)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "2px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/2": {
+      "path": "1/2",
+      "tag": "div",
+      "role": "stat-card",
+      "rect": {
+        "x": 680,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "ink": {
+        "x": 680,
+        "y": 108,
+        "width": 312,
+        "height": 89
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "8px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "1/2/0": {
+      "path": "1/2/0",
+      "tag": "div",
+      "role": "stat-label",
+      "rect": {
+        "x": 692,
+        "y": 120,
+        "width": 288,
+        "height": 18
+      },
+      "ink": {
+        "x": 692,
+        "y": 121,
+        "width": 54.88,
+        "height": 15
+      },
+      "glyph": {
+        "x": 692,
+        "y": 121,
+        "width": 54.88,
+        "height": 15
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(107, 114, 128)",
+      "borderRadius": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "text": "Expenses"
+    },
+    "1/2/1": {
+      "path": "1/2/1",
+      "tag": "div",
+      "role": "stat-value",
+      "rect": {
+        "x": 692,
+        "y": 144,
+        "width": 288,
+        "height": 27
+      },
+      "ink": {
+        "x": 692,
+        "y": 146,
+        "width": 64.81,
+        "height": 23
+      },
+      "glyph": {
+        "x": 692,
+        "y": 146,
+        "width": 64.81,
+        "height": 23
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(28, 28, 48)",
+      "borderRadius": "0px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "text": "$8,200"
+    },
+    "1/2/2": {
+      "path": "1/2/2",
+      "tag": "div",
+      "role": "stat-bar",
+      "rect": {
+        "x": 692,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "ink": {
+        "x": 692,
+        "y": 181,
+        "width": 288,
+        "height": 4
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(239, 68, 68)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "2px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/0": {
+      "path": "2/0",
+      "tag": "div",
+      "role": "card-header",
+      "rect": {
+        "x": 44,
+        "y": 233,
+        "width": 936,
+        "height": 21
+      },
+      "ink": {
+        "x": 44,
+        "y": 235,
+        "width": 936,
+        "height": 17
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/0/0": {
+      "path": "2/0/0",
+      "tag": "div",
+      "role": "card-title",
+      "rect": {
+        "x": 44,
+        "y": 233,
+        "width": 136.66,
+        "height": 21
+      },
+      "ink": {
+        "x": 44,
+        "y": 235,
+        "width": 136.66,
+        "height": 17
+      },
+      "glyph": {
+        "x": 44,
+        "y": 235,
+        "width": 136.66,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(17, 24, 39)",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "text": "Recent Transactions"
+    },
+    "2/0/1": {
+      "path": "2/0/1",
+      "tag": "div",
+      "role": "card-link",
+      "rect": {
+        "x": 906.02,
+        "y": 233,
+        "width": 73.98,
+        "height": 21
+      },
+      "ink": {
+        "x": 906.02,
+        "y": 235,
+        "width": 73.98,
+        "height": 17
+      },
+      "glyph": {
+        "x": 906.02,
+        "y": 235,
+        "width": 73.98,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(99, 102, 241)",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "text": "View All →"
+    },
+    "2/1": {
+      "path": "2/1",
+      "tag": "div",
+      "role": "transaction-row",
+      "rect": {
+        "x": 44,
+        "y": 266,
+        "width": 936,
+        "height": 48
+      },
+      "ink": {
+        "x": 44,
+        "y": 273,
+        "width": 936,
+        "height": 33.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/1/0": {
+      "path": "2/1/0",
+      "tag": "div",
+      "role": "row-icon",
+      "rect": {
+        "x": 44,
+        "y": 274,
+        "width": 32,
+        "height": 32
+      },
+      "ink": {
+        "x": 44,
+        "y": 274,
+        "width": 32,
+        "height": 32
+      },
+      "glyph": {
+        "x": 54.16,
+        "y": 281.5,
+        "width": 11.69,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(236, 253, 245)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "50%",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "text": "↑"
+    },
+    "2/1/1": {
+      "path": "2/1/1",
+      "tag": "div",
+      "role": "row-text",
+      "rect": {
+        "x": 84,
+        "y": 272,
+        "width": 833.39,
+        "height": 36
+      },
+      "ink": {
+        "x": 84,
+        "y": 273,
+        "width": 94.73,
+        "height": 33.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/1/1/0": {
+      "path": "2/1/1/0",
+      "tag": "div",
+      "role": "row-name",
+      "rect": {
+        "x": 84,
+        "y": 272,
+        "width": 833.39,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 273,
+        "width": 94.73,
+        "height": 16
+      },
+      "glyph": {
+        "x": 84,
+        "y": 273,
+        "width": 94.73,
+        "height": 16
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(17, 24, 39)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "text": "Stripe Payment"
+    },
+    "2/1/1/1": {
+      "path": "2/1/1/1",
+      "tag": "div",
+      "role": "row-date",
+      "rect": {
+        "x": 84,
+        "y": 291.5,
+        "width": 833.39,
+        "height": 16.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 292.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "glyph": {
+        "x": 84,
+        "y": 292.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "borderRadius": "0px",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "text": "Mar 8, 2026"
+    },
+    "2/1/2": {
+      "path": "2/1/2",
+      "tag": "div",
+      "role": "row-amount",
+      "rect": {
+        "x": 925.39,
+        "y": 280.25,
+        "width": 54.61,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 925.39,
+        "y": 281.25,
+        "width": 54.61,
+        "height": 17
+      },
+      "glyph": {
+        "x": 925.39,
+        "y": 281.25,
+        "width": 54.61,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(16, 185, 129)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "text": "+$2,400"
+    },
+    "2/2": {
+      "path": "2/2",
+      "tag": "div",
+      "role": "transaction-row",
+      "rect": {
+        "x": 44,
+        "y": 326,
+        "width": 936,
+        "height": 49
+      },
+      "ink": {
+        "x": 44,
+        "y": 326,
+        "width": 936,
+        "height": 49
+      },
+      "glyph": null,
+      "borderTop": {
+        "x": 44,
+        "y": 326,
+        "width": 936,
+        "height": 1
+      },
+      "paintsItself": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/2/0": {
+      "path": "2/2/0",
+      "tag": "div",
+      "role": "row-icon",
+      "rect": {
+        "x": 44,
+        "y": 335,
+        "width": 32,
+        "height": 32
+      },
+      "ink": {
+        "x": 44,
+        "y": 335,
+        "width": 32,
+        "height": 32
+      },
+      "glyph": {
+        "x": 54.16,
+        "y": 342.5,
+        "width": 11.69,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(254, 242, 242)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "text": "↓"
+    },
+    "2/2/1": {
+      "path": "2/2/1",
+      "tag": "div",
+      "role": "row-text",
+      "rect": {
+        "x": 84,
+        "y": 333,
+        "width": 849,
+        "height": 36
+      },
+      "ink": {
+        "x": 84,
+        "y": 334,
+        "width": 87.44,
+        "height": 33.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/2/1/0": {
+      "path": "2/2/1/0",
+      "tag": "div",
+      "role": "row-name",
+      "rect": {
+        "x": 84,
+        "y": 333,
+        "width": 849,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 334,
+        "width": 87.44,
+        "height": 16
+      },
+      "glyph": {
+        "x": 84,
+        "y": 334,
+        "width": 87.44,
+        "height": 16
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(17, 24, 39)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "text": "AWS Services"
+    },
+    "2/2/1/1": {
+      "path": "2/2/1/1",
+      "tag": "div",
+      "role": "row-date",
+      "rect": {
+        "x": 84,
+        "y": 352.5,
+        "width": 849,
+        "height": 16.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 353.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "glyph": {
+        "x": 84,
+        "y": 353.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "borderRadius": "0px",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "text": "Mar 8, 2026"
+    },
+    "2/2/2": {
+      "path": "2/2/2",
+      "tag": "div",
+      "role": "row-amount",
+      "rect": {
+        "x": 941,
+        "y": 341.25,
+        "width": 39,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 941,
+        "y": 342.25,
+        "width": 39,
+        "height": 17
+      },
+      "glyph": {
+        "x": 941,
+        "y": 342.25,
+        "width": 39,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(239, 68, 68)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "text": "-$840"
+    },
+    "2/3": {
+      "path": "2/3",
+      "tag": "div",
+      "role": "transaction-row",
+      "rect": {
+        "x": 44,
+        "y": 387,
+        "width": 936,
+        "height": 49
+      },
+      "ink": {
+        "x": 44,
+        "y": 387,
+        "width": 936,
+        "height": 49
+      },
+      "glyph": null,
+      "borderTop": {
+        "x": 44,
+        "y": 387,
+        "width": 936,
+        "height": 1
+      },
+      "paintsItself": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/3/0": {
+      "path": "2/3/0",
+      "tag": "div",
+      "role": "row-icon",
+      "rect": {
+        "x": 44,
+        "y": 396,
+        "width": 32,
+        "height": 32
+      },
+      "ink": {
+        "x": 44,
+        "y": 396,
+        "width": 32,
+        "height": 32
+      },
+      "glyph": {
+        "x": 54.16,
+        "y": 403.5,
+        "width": 11.69,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(236, 253, 245)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "text": "↑"
+    },
+    "2/3/1": {
+      "path": "2/3/1",
+      "tag": "div",
+      "role": "row-text",
+      "rect": {
+        "x": 84,
+        "y": 394,
+        "width": 833.39,
+        "height": 36
+      },
+      "ink": {
+        "x": 84,
+        "y": 395,
+        "width": 84.08,
+        "height": 33.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/3/1/0": {
+      "path": "2/3/1/0",
+      "tag": "div",
+      "role": "row-name",
+      "rect": {
+        "x": 84,
+        "y": 394,
+        "width": 833.39,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 395,
+        "width": 84.08,
+        "height": 16
+      },
+      "glyph": {
+        "x": 84,
+        "y": 395,
+        "width": 84.08,
+        "height": 16
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(17, 24, 39)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "text": "Client Invoice"
+    },
+    "2/3/1/1": {
+      "path": "2/3/1/1",
+      "tag": "div",
+      "role": "row-date",
+      "rect": {
+        "x": 84,
+        "y": 413.5,
+        "width": 833.39,
+        "height": 16.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 414.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "glyph": {
+        "x": 84,
+        "y": 414.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "borderRadius": "0px",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "text": "Mar 8, 2026"
+    },
+    "2/3/2": {
+      "path": "2/3/2",
+      "tag": "div",
+      "role": "row-amount",
+      "rect": {
+        "x": 925.39,
+        "y": 402.25,
+        "width": 54.61,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 925.39,
+        "y": 403.25,
+        "width": 54.61,
+        "height": 17
+      },
+      "glyph": {
+        "x": 925.39,
+        "y": 403.25,
+        "width": 54.61,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(16, 185, 129)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "text": "+$5,200"
+    },
+    "2/4": {
+      "path": "2/4",
+      "tag": "div",
+      "role": "transaction-row",
+      "rect": {
+        "x": 44,
+        "y": 448,
+        "width": 936,
+        "height": 49
+      },
+      "ink": {
+        "x": 44,
+        "y": 448,
+        "width": 936,
+        "height": 49
+      },
+      "glyph": null,
+      "borderTop": {
+        "x": 44,
+        "y": 448,
+        "width": 936,
+        "height": 1
+      },
+      "paintsItself": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/4/0": {
+      "path": "2/4/0",
+      "tag": "div",
+      "role": "row-icon",
+      "rect": {
+        "x": 44,
+        "y": 457,
+        "width": 32,
+        "height": 32
+      },
+      "ink": {
+        "x": 44,
+        "y": 457,
+        "width": 32,
+        "height": 32
+      },
+      "glyph": {
+        "x": 54.16,
+        "y": 464.5,
+        "width": 11.69,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(254, 242, 242)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "4px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "text": "↓"
+    },
+    "2/4/1": {
+      "path": "2/4/1",
+      "tag": "div",
+      "role": "row-text",
+      "rect": {
+        "x": 84,
+        "y": 455,
+        "width": 856.8,
+        "height": 36
+      },
+      "ink": {
+        "x": 84,
+        "y": 456,
+        "width": 89.59,
+        "height": 33.5
+      },
+      "glyph": null,
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "borderRadius": "0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "text": ""
+    },
+    "2/4/1/0": {
+      "path": "2/4/1/0",
+      "tag": "div",
+      "role": "row-name",
+      "rect": {
+        "x": 84,
+        "y": 455,
+        "width": 856.8,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 456,
+        "width": 89.59,
+        "height": 16
+      },
+      "glyph": {
+        "x": 84,
+        "y": 456,
+        "width": 89.59,
+        "height": 16
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(17, 24, 39)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "text": "Figma License"
+    },
+    "2/4/1/1": {
+      "path": "2/4/1/1",
+      "tag": "div",
+      "role": "row-date",
+      "rect": {
+        "x": 84,
+        "y": 474.5,
+        "width": 856.8,
+        "height": 16.5
+      },
+      "ink": {
+        "x": 84,
+        "y": 475.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "glyph": {
+        "x": 84,
+        "y": 475.5,
+        "width": 63.36,
+        "height": 14
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "borderRadius": "0px",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "text": "Mar 8, 2026"
+    },
+    "2/4/2": {
+      "path": "2/4/2",
+      "tag": "div",
+      "role": "row-amount",
+      "rect": {
+        "x": 948.8,
+        "y": 463.25,
+        "width": 31.2,
+        "height": 19.5
+      },
+      "ink": {
+        "x": 948.8,
+        "y": 464.25,
+        "width": 31.2,
+        "height": 17
+      },
+      "glyph": {
+        "x": 948.8,
+        "y": 464.25,
+        "width": 31.2,
+        "height": 17
+      },
+      "borderTop": null,
+      "paintsItself": false,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(239, 68, 68)",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "text": "-$45"
+    },
+    "3/0": {
+      "path": "3/0",
+      "tag": "button",
+      "role": "button-primary",
+      "rect": {
+        "x": 32,
+        "y": 570.5,
+        "width": 133.91,
+        "height": 37.5
+      },
+      "ink": {
+        "x": 32,
+        "y": 570.5,
+        "width": 133.91,
+        "height": 37.5
+      },
+      "glyph": {
+        "x": 46,
+        "y": 580.5,
+        "width": 105.91,
+        "height": 16
+      },
+      "borderTop": null,
+      "paintsItself": true,
+      "background": "rgb(124, 58, 237)",
+      "color": "rgb(255, 255, 255)",
+      "borderRadius": "6px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "text": "New Transaction"
+    },
+    "3/1": {
+      "path": "3/1",
+      "tag": "button",
+      "role": "button-secondary",
+      "rect": {
+        "x": 173.91,
+        "y": 570.5,
+        "width": 105.27,
+        "height": 37.5
+      },
+      "ink": {
+        "x": 173.91,
+        "y": 570.5,
+        "width": 105.27,
+        "height": 37.5
+      },
+      "glyph": {
+        "x": 190.91,
+        "y": 580.5,
+        "width": 71.27,
+        "height": 16
+      },
+      "borderTop": {
+        "x": 173.91,
+        "y": 570.5,
+        "width": 105.27,
+        "height": 1
+      },
+      "paintsItself": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(107, 114, 128)",
+      "borderRadius": "6px",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "text": "Export CSV"
+    }
+  }
+}

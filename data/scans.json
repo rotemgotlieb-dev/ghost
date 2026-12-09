@@ -1,0 +1,10 @@
+[
+  {
+    "id": "meridian-001",
+    "page": "Meridian · payments dashboard",
+    "wcagPage": "Payments",
+    "date": "2026-03-10",
+    "fidelityScore": 87.3,
+    "aiSummary": "Seven deviations on the Meridian payments dashboard. One is critical: the primary button ships #7C3AED where the $accent token resolves to #4F46E5. One is high: the first transaction icon renders as a 50% circle against an 8px spec. The remaining five are sizing, spacing, color and typography drift on the NavBar and the stat cards, plus one undocumented tint on Total Balance."
+  }
+]
